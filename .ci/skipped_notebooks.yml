@@ -175,6 +175,13 @@
         - macos-13
         - ubuntu-22.04
         - windows-2022
+# InternVLA-A1.5 needs ~22 GB RAM to export and ~25 GB disk (9.4 GB checkpoints, 5.3 GB IRs, packages).
+- notebook: notebooks/internvla-a1.5/internvla-a1.5.ipynb
+  skips:
+    - os:
+        - macos-13
+        - ubuntu-22.04
+        - windows-2022
 - notebook: notebooks/hello-npu/hello-npu.ipynb
   skips:
     - device:

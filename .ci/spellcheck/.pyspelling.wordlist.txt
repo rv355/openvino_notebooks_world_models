@@ -237,6 +237,7 @@ DeepLabV
 DeepMind's
 DeepSeek
 DeepStack
+DeltaNet
 demucs
 denoise
 denoised
@@ -260,6 +261,7 @@ Dettmers
 dev
 DFL
 DFlash
+discretized
 DSpark
 dGPU
 dGPUs
@@ -374,6 +376,7 @@ formatter
 fp
 FP
 FPN
+Franka
 Freesound
 FreeVC
 freevc
@@ -1057,6 +1060,8 @@ RegNet
 RegNetY
 regressively
 reidentification
+reimplemented
+reimplements
 ReLU
 renderer
 René
@@ -1119,6 +1124,7 @@ scalability
 Scalable
 scalable
 ScaleMapLearner
+schemas
 schnell
 Schuster
 sCM
@@ -1319,6 +1325,9 @@ UNets
 Unimodal
 Unitree
 UniPC
+unnormalized
+unnormalizes
+unpadded
 Unsloth
 unsqueeze
 Uparrow
